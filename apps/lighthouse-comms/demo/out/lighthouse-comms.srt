@@ -1,0 +1,31 @@
+1
+00:00:03,200 --> 00:00:06,771
+On Boxing Day with three people on call, Lighthouse Comms
+
+2
+00:00:06,771 --> 00:00:10,780
+keeps every major-incident update on a visible nautical cadence.
+
+3
+00:00:11,825 --> 00:00:15,695
+Checkout payment timeouts is a SEV-1 whose customer light
+
+4
+00:00:15,695 --> 00:00:20,245
+has gone dark—fifty minutes overdue—while its ships drift offshore.
+
+5
+00:00:21,051 --> 00:00:24,471
+In the Signal lamp, customer updates are linted live
+
+6
+00:00:24,471 --> 00:00:27,891
+for impact, action, and a promised next-update time.
+
+7
+00:00:28,695 --> 00:00:31,884
+Resolving an incident requires a final customer message
+
+8
+00:00:31,884 --> 00:00:34,725
+and a postmortem owner within five business days.
